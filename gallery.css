@@ -86,7 +86,7 @@ h1 span { color: var(--accent); }
   left: clamp(1.55rem, 4.7vw, 5rem);
   bottom: 2.75rem;
   width: min(19.75rem, calc(var(--stage-left) - 2.3rem));
-  max-height: 53%;
+  max-height: min(56%, calc(100% - 16rem));
   overflow: auto;
   background: var(--panel);
   border: 1px solid var(--line);
@@ -111,6 +111,21 @@ fieldset { margin: 0; border: 0; padding: 0 1rem .9rem; min-width: 0; }
 .control-group + .control-group { margin-top: .62rem; }
 h2 { margin: 0 0 .4rem; color: var(--quiet); font-size: .74rem; font-weight: 650; }
 .choices, .toggles { display: flex; flex-wrap: wrap; gap: .32rem; }
+.presets, .costumes { display: grid; }
+.presets { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.costumes {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  padding: .16rem;
+}
+.choices.costumes button {
+  border-color: transparent;
+  font-weight: 650;
+  padding: .49rem .35rem;
+}
+.choices.costumes button[aria-pressed="true"] { border-color: var(--accent); }
 .choices button {
   border: 1px solid var(--line);
   border-radius: .5rem;

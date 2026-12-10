@@ -33,18 +33,36 @@
       <summary>互动控制</summary>
       <fieldset id="options" disabled>
         <div class="control-group">
+          <h2 id="costumes">服装切换</h2>
+          <div class="choices costumes" role="group" aria-labelledby="costumes">
+            <button type="button" data-costume="0" aria-pressed="true">和服</button>
+            <button type="button" data-costume="1" aria-pressed="false">便服</button>
+          </div>
+        </div>
+        <div class="control-group">
           <h2 id="expressions">表情切换</h2>
-          <div class="choices" role="group" aria-labelledby="expressions">
+          <div class="choices presets" role="group" aria-labelledby="expressions">
             <button type="button" data-expression="default_smile" aria-pressed="true">默认微笑</button>
-            <button type="button" data-expression="shy" aria-pressed="false">害羞</button>
-            <button type="button" data-expression="happy_closed" aria-pressed="false">闭眼微笑</button>
+            <button type="button" data-expression="happy_closed" aria-pressed="false">闭眼浅笑</button>
+            <button type="button" data-expression="gentle_half" aria-pressed="false">温柔半眯</button>
+            <button type="button" data-expression="shy_teary" aria-pressed="false">害羞含泪</button>
             <button type="button" data-expression="blush_heavy" aria-pressed="false">重度脸红</button>
+            <button type="button" data-expression="surprised" aria-pressed="false">惊讶</button>
+            <button type="button" data-expression="quiet_serious" aria-pressed="false">安静认真</button>
+            <button type="button" data-expression="worried_closed" aria-pressed="false">忧郁闭眼</button>
+            <button type="button" data-expression="pout" aria-pressed="false">微嗔鼓嘴</button>
           </div>
         </div>
         <div class="control-group">
           <h2 id="motions">互动动作</h2>
-          <div class="choices" role="group" aria-labelledby="motions">
+          <div class="choices presets" role="group" aria-labelledby="motions">
             <button type="button" data-motion="Idle" aria-pressed="true">待机</button>
+            <button type="button" data-motion="Talk" aria-pressed="false">说话</button>
+            <button type="button" data-motion="Happy" aria-pressed="false">开心</button>
+            <button type="button" data-motion="Shy" aria-pressed="false">害羞</button>
+            <button type="button" data-motion="Surprised" aria-pressed="false">惊讶</button>
+            <button type="button" data-motion="Nod" aria-pressed="false">点头</button>
+            <button type="button" data-motion="ShakeHead" aria-pressed="false">摇头</button>
             <button type="button" data-motion="TapHead" aria-pressed="false">摸头</button>
             <button type="button" data-motion="TapBody" aria-pressed="false">轻触身体</button>
           </div>

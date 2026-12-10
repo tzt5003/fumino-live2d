@@ -1,0 +1,143 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "fumino_01l.moc3",
+    "Textures": [
+      "fumino_01l.4096/texture_00.png"
+    ],
+    "Physics": "fumino_01l.physics3.json",
+    "DisplayInfo": "fumino_01l.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "default_smile",
+        "File": "expressions/default_smile.exp3.json"
+      },
+      {
+        "Name": "happy_closed",
+        "File": "expressions/happy_closed.exp3.json"
+      },
+      {
+        "Name": "gentle_half",
+        "File": "expressions/gentle_half.exp3.json"
+      },
+      {
+        "Name": "shy_teary",
+        "File": "expressions/shy_teary.exp3.json"
+      },
+      {
+        "Name": "blush_heavy",
+        "File": "expressions/blush_heavy.exp3.json"
+      },
+      {
+        "Name": "surprised",
+        "File": "expressions/surprised.exp3.json"
+      },
+      {
+        "Name": "quiet_serious",
+        "File": "expressions/quiet_serious.exp3.json"
+      },
+      {
+        "Name": "worried_closed",
+        "File": "expressions/worried_closed.exp3.json"
+      },
+      {
+        "Name": "pout",
+        "File": "expressions/pout.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "motions/idle.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.2,
+          "FileLoop": true,
+          "Interruptable": true
+        }
+      ],
+      "Talk": [
+        {
+          "File": "motions/talk.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "Happy": [
+        {
+          "File": "motions/happy.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "Shy": [
+        {
+          "File": "motions/shy.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "Surprised": [
+        {
+          "File": "motions/surprised.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "Nod": [
+        {
+          "File": "motions/nod.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "ShakeHead": [
+        {
+          "File": "motions/shake_head.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "TapHead": [
+        {
+          "File": "motions/tap_head.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "TapBody": [
+        {
+          "File": "motions/tap_body.motion3.json",
+          "FadeInTime": 0.08,
+          "FadeOutTime": 0.2
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": [
+    {
+      "Id": "Head_Face",
+      "Name": "Head"
+    },
+    {
+      "Id": "Neck_Collarbone",
+      "Name": "Body"
+    }
+  ]
+}

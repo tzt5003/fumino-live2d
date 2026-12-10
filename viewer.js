@@ -36,7 +36,7 @@ async function uploadTexture(gl, url) {
 }
 
 async function loadModel(gl) {
-  const base = new URL('./model/fumino_01l/fumino_01l.model3.json', import.meta.url);
+  const base = new URL('./models/fumino_01l/fumino_01l.model3.json', import.meta.url);
   const configData = await request(base, 'arrayBuffer');
   const config = JSON.parse(new TextDecoder().decode(configData));
   const refs = config.FileReferences;
@@ -262,6 +262,7 @@ function startGallery(gl, assets) {
   const hitAreas = config.HitAreas.map(({ Id, Name }) => [Name, model.getDrawableIndex(getId(Id))]);
   let motion = 'Idle';
   let expression = 'default_smile';
+  const costume = { from: 0, value: 0, target: 0, elapsed: 1 };
   let frames = 0;
   let physicsActive = true;
   let time = performance.now();
@@ -290,12 +291,12 @@ function startGallery(gl, assets) {
       bottom = Math.min(bottom, vertices[i + 1]);
       top = Math.max(top, vertices[i + 1]);
     }
-    if (name === 'Head') {
-      // Head_Base includes the neck under the kimono. Include the crown above
-      // the skull and leave the collar to the Body hit area.
-      const sourceToModel = model.getCanvasHeight() / 2780;
-      bottom += 150 * sourceToModel;
-      top += 60 * sourceToModel;
+    const sourceToModel = model.getCanvasHeight() / 2780;
+    if (name === 'Head') top += 72 * sourceToModel;
+    if (name === 'Body') {
+      left -= 150 * sourceToModel;
+      right += 150 * sourceToModel;
+      bottom -= 400 * sourceToModel;
     }
     return { left, right, bottom, top };
   }
@@ -316,6 +317,16 @@ function startGallery(gl, assets) {
   }
 
   wireInput(camera, hit, startMotion, target);
+  for (const button of document.querySelectorAll('[data-costume]')) {
+    button.addEventListener('click', () => {
+      const next = Number(button.dataset.costume);
+      if (next === costume.target) return;
+      costume.from = costume.value;
+      costume.target = next;
+      costume.elapsed = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 0;
+      setPressed('[data-costume]', 'costume', button.dataset.costume);
+    });
+  }
   for (const button of document.querySelectorAll('[data-motion]')) {
     button.addEventListener('click', () => startMotion(button.dataset.motion));
   }
@@ -365,6 +376,10 @@ function startGallery(gl, assets) {
         if (tap.isFinished()) startMotion('Idle');
       }
       faces.updateMotion(model, dt);
+      costume.elapsed = Math.min(1, costume.elapsed + dt / .28);
+      const fade = costume.elapsed ** 2 * (3 - 2 * costume.elapsed);
+      costume.value = costume.from + (costume.target - costume.from) * fade;
+      set('ParamCostume', costume.value);
       if (simulate.checked) {
         if (!physicsActive) physics.stabilization(model);
         physics.evaluate(model, dt);
@@ -392,7 +407,8 @@ function startGallery(gl, assets) {
       frames, motion, expression, camera: { ...camera.state },
       parameters: Object.fromEntries([
         'ParamAngleX', 'ParamAngleY', 'ParamEyeBallX', 'ParamEyeBallY', 'ParamEyeLOpen',
-        'ParamExpShy', 'ParamExpClosedSmile', 'ParamExpBlushHeavy', 'ParamBreath', ...physicsIds,
+        'ParamCostume', 'ParamMouthOpenY', 'ParamMouthForm', 'ParamEyeTear', 'ParamPupilScale',
+        'ParamBlush', 'ParamBreath', ...physicsIds,
       ].map(id => [id, get(id)])),
       chains: physicsConfig.Meta.PhysicsSettingCount,
       physicsFps: physicsConfig.Meta.Fps,

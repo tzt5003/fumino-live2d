@@ -1,0 +1,43 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.25,
+  "FadeOutTime": 0.25,
+  "IsModelCustomizationExpression": false,
+  "Parameters": [
+    {
+      "Id": "ParamEyeLOpen",
+      "Value": 1.19,
+      "Blend": "Multiply"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "Value": 1.19,
+      "Blend": "Multiply"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "Value": 0.8,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "Value": 0.83,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamPupilScale",
+      "Value": -0.22,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "Value": 0.49,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "Value": -0.66,
+      "Blend": "Add"
+    }
+  ]
+}

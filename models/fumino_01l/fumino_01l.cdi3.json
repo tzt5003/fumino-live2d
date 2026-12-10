@@ -1,0 +1,366 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "GroupTracking",
+      "Name": "Head turn"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "GroupTracking",
+      "Name": "Head pitch"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "GroupTracking",
+      "Name": "Head tilt"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "GroupTracking",
+      "Name": "Left eye open"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "GroupTracking",
+      "Name": "Right eye open"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "GroupTracking",
+      "Name": "Gaze X"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "GroupTracking",
+      "Name": "Gaze Y"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "GroupExpressions",
+      "Name": "Left brow height"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "GroupExpressions",
+      "Name": "Right brow height"
+    },
+    {
+      "Id": "ParamBrowForm",
+      "GroupId": "GroupExpressions",
+      "Name": "Brow arch"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "GroupExpressions",
+      "Name": "Left eye smile"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "GroupExpressions",
+      "Name": "Right eye smile"
+    },
+    {
+      "Id": "ParamEyeTear",
+      "GroupId": "GroupExpressions",
+      "Name": "Tear glints"
+    },
+    {
+      "Id": "ParamPupilScale",
+      "GroupId": "GroupExpressions",
+      "Name": "Pupil scale"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "GroupExpressions",
+      "Name": "Mouth open"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "GroupExpressions",
+      "Name": "Mouth form"
+    },
+    {
+      "Id": "ParamBlush",
+      "GroupId": "GroupExpressions",
+      "Name": "Cheek blush"
+    },
+    {
+      "Id": "ParamSweat",
+      "GroupId": "GroupExpressions",
+      "Name": "Cheek sweat drop"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "GroupBody",
+      "Name": "Body sway"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "GroupBody",
+      "Name": "Body pitch"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "GroupBody",
+      "Name": "Body tilt"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "GroupBody",
+      "Name": "Breathing"
+    },
+    {
+      "Id": "ParamArmL",
+      "GroupId": "GroupArms",
+      "Name": "Left shoulder"
+    },
+    {
+      "Id": "ParamArmElbowL",
+      "GroupId": "GroupArms",
+      "Name": "Left elbow"
+    },
+    {
+      "Id": "ParamArmWristL",
+      "GroupId": "GroupArms",
+      "Name": "Left wrist"
+    },
+    {
+      "Id": "ParamArmR",
+      "GroupId": "GroupArms",
+      "Name": "Right shoulder"
+    },
+    {
+      "Id": "ParamArmElbowR",
+      "GroupId": "GroupArms",
+      "Name": "Right elbow"
+    },
+    {
+      "Id": "ParamArmWristR",
+      "GroupId": "GroupArms",
+      "Name": "Right wrist"
+    },
+    {
+      "Id": "ParamCostume",
+      "GroupId": "GroupCostume",
+      "Name": "Costume (kimono / casual)"
+    },
+    {
+      "Id": "ParamHairBangs",
+      "GroupId": "GroupPhysics",
+      "Name": "Bangs Center"
+    },
+    {
+      "Id": "ParamHairBangsL",
+      "GroupId": "GroupPhysics",
+      "Name": "Bangs L"
+    },
+    {
+      "Id": "ParamHairBangsR",
+      "GroupId": "GroupPhysics",
+      "Name": "Bangs R"
+    },
+    {
+      "Id": "ParamHairSideL",
+      "GroupId": "GroupPhysics",
+      "Name": "Strand Outer L"
+    },
+    {
+      "Id": "ParamHairSideLTip",
+      "GroupId": "GroupPhysics",
+      "Name": "Strand Outer L tip"
+    },
+    {
+      "Id": "ParamHairSideR",
+      "GroupId": "GroupPhysics",
+      "Name": "Strand Outer R"
+    },
+    {
+      "Id": "ParamHairSideRTip",
+      "GroupId": "GroupPhysics",
+      "Name": "Strand Outer R tip"
+    },
+    {
+      "Id": "ParamHairLock",
+      "GroupId": "GroupPhysics",
+      "Name": "Hair Shoulder Lock R"
+    },
+    {
+      "Id": "ParamHairTie",
+      "GroupId": "GroupPhysics",
+      "Name": "Hair Tie Ribbon R"
+    },
+    {
+      "Id": "ParamHairBack",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Hair Base"
+    },
+    {
+      "Id": "ParamHairBraid",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Braid"
+    },
+    {
+      "Id": "ParamHairTailL",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Tail L"
+    },
+    {
+      "Id": "ParamHairTailLTip",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Tail L tip"
+    },
+    {
+      "Id": "ParamHairTailR",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Tail R"
+    },
+    {
+      "Id": "ParamHairTailRTip",
+      "GroupId": "GroupPhysics",
+      "Name": "Rear Tail R tip"
+    },
+    {
+      "Id": "ParamRibbonBackL",
+      "GroupId": "GroupPhysics",
+      "Name": "Hair Ribbon Back L"
+    },
+    {
+      "Id": "ParamRibbonBackR",
+      "GroupId": "GroupPhysics",
+      "Name": "Hair Ribbon Back R"
+    },
+    {
+      "Id": "ParamSleeveFlapL",
+      "GroupId": "GroupPhysics",
+      "Name": "Kimono Sleeve Flap L"
+    },
+    {
+      "Id": "ParamSleeveFlapR",
+      "GroupId": "GroupPhysics",
+      "Name": "Kimono Sleeve Flap R"
+    },
+    {
+      "Id": "ParamObiBow",
+      "GroupId": "GroupPhysics",
+      "Name": "Kimono Obi Bow"
+    },
+    {
+      "Id": "ParamLegBowL",
+      "GroupId": "GroupPhysics",
+      "Name": "Casual LegBow L"
+    },
+    {
+      "Id": "ParamLegBowR",
+      "GroupId": "GroupPhysics",
+      "Name": "Casual LegBow R"
+    },
+    {
+      "Id": "ParamSkirtSway",
+      "GroupId": "GroupPhysics",
+      "Name": "Kimono Torso Skirt"
+    },
+    {
+      "Id": "ParamEyeJellyX",
+      "GroupId": "GroupPhysics",
+      "Name": "Eye highlight spring X"
+    },
+    {
+      "Id": "ParamEyeJellyY",
+      "GroupId": "GroupPhysics",
+      "Name": "Eye highlight spring Y"
+    }
+  ],
+  "ParameterGroups": [
+    {
+      "Id": "GroupTracking",
+      "GroupId": "",
+      "Name": "Tracking"
+    },
+    {
+      "Id": "GroupExpressions",
+      "GroupId": "",
+      "Name": "Expressions"
+    },
+    {
+      "Id": "GroupBody",
+      "GroupId": "",
+      "Name": "Body"
+    },
+    {
+      "Id": "GroupArms",
+      "GroupId": "",
+      "Name": "Arms"
+    },
+    {
+      "Id": "GroupCostume",
+      "GroupId": "",
+      "Name": "Costume"
+    },
+    {
+      "Id": "GroupPhysics",
+      "GroupId": "",
+      "Name": "Physics"
+    }
+  ],
+  "Parts": [
+    {
+      "Id": "PartBackHair",
+      "Name": "Rear hair"
+    },
+    {
+      "Id": "PartFrontHair",
+      "Name": "Front hair"
+    },
+    {
+      "Id": "PartRibbons",
+      "Name": "Kimono hair ribbons"
+    },
+    {
+      "Id": "PartKimono",
+      "Name": "Kimono"
+    },
+    {
+      "Id": "PartCasual",
+      "Name": "Casual clothes"
+    },
+    {
+      "Id": "PartCasualCollar",
+      "Name": "Casual collar"
+    },
+    {
+      "Id": "PartNeck",
+      "Name": "Neck and collarbone"
+    },
+    {
+      "Id": "PartHead",
+      "Name": "Head"
+    },
+    {
+      "Id": "PartBlush",
+      "Name": "Blush and sweat"
+    },
+    {
+      "Id": "PartMouth",
+      "Name": "Mouth"
+    },
+    {
+      "Id": "PartRightEye",
+      "Name": "Right eye"
+    },
+    {
+      "Id": "PartLeftEye",
+      "Name": "Left eye"
+    },
+    {
+      "Id": "PartBrows",
+      "Name": "Brows"
+    },
+    {
+      "Id": "PartEars",
+      "Name": "Ears"
+    }
+  ],
+  "CombinedParameters": []
+}

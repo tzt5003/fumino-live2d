@@ -1,0 +1,2615 @@
+{
+  "Version": 3,
+  "Meta": {
+    "PhysicsSettingCount": 21,
+    "TotalInputCount": 129,
+    "TotalOutputCount": 25,
+    "VertexCount": 63,
+    "Fps": 60,
+    "EffectiveForces": {
+      "Gravity": {
+        "X": 0,
+        "Y": -1
+      },
+      "Wind": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    "PhysicsDictionary": [
+      {
+        "Id": "PhysicsHairBangs",
+        "Name": "Bangs Center"
+      },
+      {
+        "Id": "PhysicsHairBangsL",
+        "Name": "Bangs L"
+      },
+      {
+        "Id": "PhysicsHairBangsR",
+        "Name": "Bangs R"
+      },
+      {
+        "Id": "PhysicsHairSideL",
+        "Name": "Strand Outer L"
+      },
+      {
+        "Id": "PhysicsHairSideR",
+        "Name": "Strand Outer R"
+      },
+      {
+        "Id": "PhysicsHairLock",
+        "Name": "Hair Shoulder Lock R"
+      },
+      {
+        "Id": "PhysicsHairTie",
+        "Name": "Hair Tie Ribbon R"
+      },
+      {
+        "Id": "PhysicsHairBack",
+        "Name": "Rear Hair Base"
+      },
+      {
+        "Id": "PhysicsHairBraid",
+        "Name": "Rear Braid"
+      },
+      {
+        "Id": "PhysicsHairTailL",
+        "Name": "Rear Tail L"
+      },
+      {
+        "Id": "PhysicsHairTailR",
+        "Name": "Rear Tail R"
+      },
+      {
+        "Id": "PhysicsRibbonBackL",
+        "Name": "Hair Ribbon Back L"
+      },
+      {
+        "Id": "PhysicsRibbonBackR",
+        "Name": "Hair Ribbon Back R"
+      },
+      {
+        "Id": "PhysicsSleeveFlapL",
+        "Name": "Kimono Sleeve Flap L"
+      },
+      {
+        "Id": "PhysicsSleeveFlapR",
+        "Name": "Kimono Sleeve Flap R"
+      },
+      {
+        "Id": "PhysicsObiBow",
+        "Name": "Kimono Obi Bow"
+      },
+      {
+        "Id": "PhysicsLegBowL",
+        "Name": "Casual LegBow L"
+      },
+      {
+        "Id": "PhysicsLegBowR",
+        "Name": "Casual LegBow R"
+      },
+      {
+        "Id": "PhysicsSkirtSway",
+        "Name": "Kimono Torso Skirt"
+      },
+      {
+        "Id": "PhysicsEyeJellyX",
+        "Name": "Eye highlight spring X"
+      },
+      {
+        "Id": "PhysicsEyeJellyY",
+        "Name": "Eye highlight spring Y"
+      }
+    ]
+  },
+  "PhysicsSettings": [
+    {
+      "Id": "PhysicsHairBangs",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairBangs"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.85,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 14
+          },
+          "Mobility": 0.61,
+          "Delay": 0.35,
+          "Acceleration": 2.4139999999999997,
+          "Radius": 14
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 24.08
+          },
+          "Mobility": 0.69,
+          "Delay": 0.4165,
+          "Acceleration": 12.78,
+          "Radius": 10.08
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairBangsL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairBangsL"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.85,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 17
+          },
+          "Mobility": 0.61,
+          "Delay": 0.41,
+          "Acceleration": 2.4139999999999997,
+          "Radius": 17
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 29.240000000000002
+          },
+          "Mobility": 0.69,
+          "Delay": 0.48789999999999994,
+          "Acceleration": 12.78,
+          "Radius": 12.24
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairBangsR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairBangsR"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 20
+          },
+          "Mobility": 0.61,
+          "Delay": 0.46,
+          "Acceleration": 1.7,
+          "Radius": 20
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 34.4
+          },
+          "Mobility": 0.69,
+          "Delay": 0.5474,
+          "Acceleration": 9,
+          "Radius": 14.399999999999999
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairSideL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairSideL"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.935,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairSideLTip"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 27
+          },
+          "Mobility": 0.61,
+          "Delay": 0.56,
+          "Acceleration": 1.7,
+          "Radius": 27
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 46.44
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6664,
+          "Acceleration": 9,
+          "Radius": 19.439999999999998
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairSideR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairSideR"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.935,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairSideRTip"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 21
+          },
+          "Mobility": 0.61,
+          "Delay": 0.44,
+          "Acceleration": 1.7,
+          "Radius": 21
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 36.12
+          },
+          "Mobility": 0.69,
+          "Delay": 0.5236,
+          "Acceleration": 9,
+          "Radius": 15.12
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairLock",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairLock"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 22
+          },
+          "Mobility": 0.61,
+          "Delay": 0.48,
+          "Acceleration": 1.7,
+          "Radius": 22
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 37.84
+          },
+          "Mobility": 0.69,
+          "Delay": 0.5711999999999999,
+          "Acceleration": 9,
+          "Radius": 15.84
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairTie",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairTie"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.85,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 13
+          },
+          "Mobility": 0.61,
+          "Delay": 0.38,
+          "Acceleration": 2.4139999999999997,
+          "Radius": 13
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 22.36
+          },
+          "Mobility": 0.69,
+          "Delay": 0.4522,
+          "Acceleration": 12.78,
+          "Radius": 9.36
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairBack",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairBack"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 24
+          },
+          "Mobility": 0.61,
+          "Delay": 0.49,
+          "Acceleration": 1.7,
+          "Radius": 24
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 41.28
+          },
+          "Mobility": 0.69,
+          "Delay": 0.5831,
+          "Acceleration": 9,
+          "Radius": 17.28
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairBraid",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairBraid"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 31
+          },
+          "Mobility": 0.61,
+          "Delay": 0.59,
+          "Acceleration": 1.7,
+          "Radius": 31
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 53.32
+          },
+          "Mobility": 0.69,
+          "Delay": 0.7021,
+          "Acceleration": 9,
+          "Radius": 22.32
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairTailL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairTailL"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.935,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairTailLTip"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 23
+          },
+          "Mobility": 0.61,
+          "Delay": 0.63,
+          "Acceleration": 1.7,
+          "Radius": 23
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 39.56
+          },
+          "Mobility": 0.69,
+          "Delay": 0.7496999999999999,
+          "Acceleration": 9,
+          "Radius": 16.56
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsHairTailR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairTailR"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.935,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairTailRTip"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 25
+          },
+          "Mobility": 0.61,
+          "Delay": 0.55,
+          "Acceleration": 1.7,
+          "Radius": 25
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 43.0
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6545,
+          "Acceleration": 9,
+          "Radius": 18.0
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsRibbonBackL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamRibbonBackL"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 24
+          },
+          "Mobility": 0.61,
+          "Delay": 0.58,
+          "Acceleration": 1.7,
+          "Radius": 24
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 41.28
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6901999999999999,
+          "Acceleration": 9,
+          "Radius": 17.28
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsRibbonBackR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 37,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ"
+          },
+          "Weight": 26,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 14,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 8,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 4,
+          "Type": "Y",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 3,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamRibbonBackR"
+          },
+          "VertexIndex": 2,
+          "Scale": 2.25,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 22
+          },
+          "Mobility": 0.61,
+          "Delay": 0.52,
+          "Acceleration": 1.7,
+          "Radius": 22
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 37.84
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6188,
+          "Acceleration": 9,
+          "Radius": 15.84
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -16,
+          "Default": 0,
+          "Maximum": 16
+        },
+        "Angle": {
+          "Minimum": -31,
+          "Default": 0,
+          "Maximum": 31
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSleeveFlapL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamArmL"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamArmElbowL"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 16,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 19,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 13,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamSleeveFlapL"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 25
+          },
+          "Mobility": 0.61,
+          "Delay": 0.62,
+          "Acceleration": 1.7,
+          "Radius": 25
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 43.0
+          },
+          "Mobility": 0.69,
+          "Delay": 0.7378,
+          "Acceleration": 9,
+          "Radius": 18.0
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSleeveFlapR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamArmR"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamArmElbowR"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 16,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 19,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 13,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamSleeveFlapR"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 23
+          },
+          "Mobility": 0.61,
+          "Delay": 0.58,
+          "Acceleration": 1.7,
+          "Radius": 23
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 39.56
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6901999999999999,
+          "Acceleration": 9,
+          "Radius": 16.56
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsObiBow",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 29,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 9,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 10,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamObiBow"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 17
+          },
+          "Mobility": 0.61,
+          "Delay": 0.5,
+          "Acceleration": 1.7,
+          "Radius": 17
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 29.240000000000002
+          },
+          "Mobility": 0.69,
+          "Delay": 0.595,
+          "Acceleration": 9,
+          "Radius": 12.24
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsLegBowL",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 29,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 9,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 10,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamLegBowL"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 21
+          },
+          "Mobility": 0.61,
+          "Delay": 0.56,
+          "Acceleration": 1.7,
+          "Radius": 21
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 36.12
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6664,
+          "Acceleration": 9,
+          "Radius": 15.12
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsLegBowR",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 29,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 9,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 10,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamLegBowR"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 19
+          },
+          "Mobility": 0.61,
+          "Delay": 0.52,
+          "Acceleration": 1.7,
+          "Radius": 19
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 32.68
+          },
+          "Mobility": 0.69,
+          "Delay": 0.6188,
+          "Acceleration": 9,
+          "Radius": 13.68
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSkirtSway",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX"
+          },
+          "Weight": 29,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ"
+          },
+          "Weight": 34,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 9,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamBreath"
+          },
+          "Weight": 10,
+          "Type": "Y",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamSkirtSway"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.55,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 24
+          },
+          "Mobility": 0.61,
+          "Delay": 0.6,
+          "Acceleration": 1.7,
+          "Radius": 24
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 41.28
+          },
+          "Mobility": 0.69,
+          "Delay": 0.714,
+          "Acceleration": 9,
+          "Radius": 17.28
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13,
+          "Default": 0,
+          "Maximum": 13
+        },
+        "Angle": {
+          "Minimum": -22,
+          "Default": 0,
+          "Maximum": 22
+        }
+      }
+    },
+    {
+      "Id": "PhysicsEyeJellyX",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeBallX"
+          },
+          "Weight": 58,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleX"
+          },
+          "Weight": 27,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen"
+          },
+          "Weight": 8,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen"
+          },
+          "Weight": 7,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamEyeJellyX"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.8,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 5
+          },
+          "Mobility": 0.61,
+          "Delay": 0.3,
+          "Acceleration": 1.7,
+          "Radius": 5
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 8.6
+          },
+          "Mobility": 0.69,
+          "Delay": 0.357,
+          "Acceleration": 9,
+          "Radius": 3.5999999999999996
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -7,
+          "Default": 0,
+          "Maximum": 7
+        },
+        "Angle": {
+          "Minimum": -11,
+          "Default": 0,
+          "Maximum": 11
+        }
+      }
+    },
+    {
+      "Id": "PhysicsEyeJellyY",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeBallY"
+          },
+          "Weight": 42,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamAngleY"
+          },
+          "Weight": 22,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen"
+          },
+          "Weight": 18,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamEyeJellyY"
+          },
+          "VertexIndex": 2,
+          "Scale": 1.75,
+          "Weight": 100,
+          "Type": "Angle",
+          "Reflect": false
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0,
+            "Y": 0
+          },
+          "Mobility": 1,
+          "Delay": 1,
+          "Acceleration": 1,
+          "Radius": 0
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 6
+          },
+          "Mobility": 0.61,
+          "Delay": 0.34,
+          "Acceleration": 1.7,
+          "Radius": 6
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 10.32
+          },
+          "Mobility": 0.69,
+          "Delay": 0.4046,
+          "Acceleration": 9,
+          "Radius": 4.32
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -7,
+          "Default": 0,
+          "Maximum": 7
+        },
+        "Angle": {
+          "Minimum": -11,
+          "Default": 0,
+          "Maximum": 11
+        }
+      }
+    }
+  ]
+}
