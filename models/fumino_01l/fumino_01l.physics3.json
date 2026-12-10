@@ -198,22 +198,22 @@
         {
           "Position": {
             "X": 0,
-            "Y": 14
+            "Y": 16
           },
           "Mobility": 0.61,
-          "Delay": 0.35,
+          "Delay": 0.39,
           "Acceleration": 2.4139999999999997,
-          "Radius": 14
+          "Radius": 16
         },
         {
           "Position": {
             "X": 0,
-            "Y": 24.08
+            "Y": 27.52
           },
           "Mobility": 0.69,
-          "Delay": 0.4165,
+          "Delay": 0.4641,
           "Acceleration": 12.78,
-          "Radius": 10.08
+          "Radius": 11.52
         }
       ],
       "Normalization": {
@@ -428,7 +428,7 @@
             "Id": "ParamHairBangsR"
           },
           "VertexIndex": 2,
-          "Scale": 2.25,
+          "Scale": 1.85,
           "Weight": 100,
           "Type": "Angle",
           "Reflect": false
@@ -448,22 +448,22 @@
         {
           "Position": {
             "X": 0,
-            "Y": 20
+            "Y": 18
           },
           "Mobility": 0.61,
-          "Delay": 0.46,
-          "Acceleration": 1.7,
-          "Radius": 20
+          "Delay": 0.43,
+          "Acceleration": 2.4139999999999997,
+          "Radius": 18
         },
         {
           "Position": {
             "X": 0,
-            "Y": 34.4
+            "Y": 30.96
           },
           "Mobility": 0.69,
-          "Delay": 0.5474,
-          "Acceleration": 9,
-          "Radius": 14.399999999999999
+          "Delay": 0.5116999999999999,
+          "Acceleration": 12.78,
+          "Radius": 12.959999999999999
         }
       ],
       "Normalization": {
