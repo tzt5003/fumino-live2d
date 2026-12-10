@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5ebe0">
+  <meta name="description" content="Fumino 01L 的互动 Live2D 展示。">
+  <title>Fumino 01L · Live2D</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./gallery.css">
+  <script defer src="https://cubism.live2d.com/sdk-web/core/06/live2dcubismcore.min.js"></script>
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <main class="gallery">
+    <div class="portrait" aria-hidden="true"></div>
+    <canvas id="stage" aria-label="Fumino Live2D 互动角色"></canvas>
+
+    <header class="top">
+      <div class="wordmark">FUMINO <span>01L</span></div>
+      <button type="button" id="theme" class="theme" aria-pressed="false">夜间</button>
+    </header>
+
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">Live2D 互动展示</p>
+      <h1 id="title">Fumino<span>.</span></h1>
+      <p class="hint">移动指针或手指，和她对视。<br>轻触头部或身体，试试她的反应。</p>
+    </section>
+
+    <div id="status" class="status" role="status">正在载入模型…</div>
+
+    <details id="controls" class="controls" open>
+      <summary>互动控制</summary>
+      <fieldset id="options" disabled>
+        <div class="control-group">
+          <h2 id="expressions">表情切换</h2>
+          <div class="choices" role="group" aria-labelledby="expressions">
+            <button type="button" data-expression="default_smile" aria-pressed="true">默认微笑</button>
+            <button type="button" data-expression="shy" aria-pressed="false">害羞</button>
+            <button type="button" data-expression="happy_closed" aria-pressed="false">闭眼微笑</button>
+            <button type="button" data-expression="blush_heavy" aria-pressed="false">重度脸红</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <h2 id="motions">互动动作</h2>
+          <div class="choices" role="group" aria-labelledby="motions">
+            <button type="button" data-motion="Idle" aria-pressed="true">待机</button>
+            <button type="button" data-motion="TapHead" aria-pressed="false">摸头</button>
+            <button type="button" data-motion="TapBody" aria-pressed="false">轻触身体</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <h2>开关与视角</h2>
+          <div class="toggles">
+            <label><input id="tracking" type="checkbox" checked> 指针追踪</label>
+            <label><input id="blinking" type="checkbox" checked> 自动眨眼</label>
+            <label><input id="physics" type="checkbox" checked> 物理模拟</label>
+          </div>
+          <div class="choices views" role="group" aria-label="取景">
+            <button type="button" data-view="portrait" aria-pressed="true">半身</button>
+            <button type="button" data-view="full" aria-pressed="false">全身</button>
+            <button type="button" id="reset">重置视角</button>
+          </div>
+        </div>
+      </fieldset>
+    </details>
+    <p class="instructions"><span class="mouse-instructions">滚轮缩放 · 拖拽平移</span><span class="touch-instructions">双指缩放与平移</span></p>
+  </main>
+</body>
+</html>
